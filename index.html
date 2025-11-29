@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriTech - Digital Farmers' Marketplace & Advisory System</title>
+    <link rel="stylesheet" href="afrifarm.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">Agri<span>Tech</span></a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" data-page="marketplace">Marketplace</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" data-page="prices">Market Prices</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" data-page="advisory">Advisory</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" data-page="cooperative">Cooperative</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                    <li class="nav-item auth-links">
+                        <a href="#" class="nav-link" id="login-link">Login</a>
+                        <a href="#" class="nav-link" id="dashboard-link" style="display:none;">Dashboard</a>
+                        <a href="#" class="nav-link" id="logout-link" style="display:none;">Logout</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Connecting Farmers & Buyers Across Africa</h1>
+                        <p>AgriTech is a digital marketplace that empowers farmers by connecting them directly to buyers, providing market insights, and offering agricultural advisory services.</p>
+                        <div class="cta-buttons">
+                            <a href="#" class="btn" id="register-farmer">Register as Farmer</a>
+                            <a href="#" class="btn btn-secondary" id="register-buyer">Register as Buyer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="about-section">
+                    <h2 class="section-title">About AgriTech</h2>
+                    <div class="card">
+                        <p>AgriTech is revolutionizing agriculture in Africa by creating a digital ecosystem that connects farmers directly with buyers, eliminates middlemen, provides real-time market prices, and offers expert advisory services. Our platform helps farmers maximize their profits while ensuring buyers get quality produce at fair prices.</p>
+                    </div>
+                </div>
+
+                <div class="features-section">
+                    <h2 class="section-title">Our Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card card">
+                            <h3>Digital Marketplace</h3>
+                            <p>Connect directly with buyers and sellers without intermediaries.</p>
+                        </div>
+                        <div class="feature-card card">
+                            <h3>Real-time Pricing</h3>
+                            <p>Access current market prices for various agricultural products.</p>
+                        </div>
+                        <div class="feature-card card">
+                            <h3>Expert Advisory</h3>
+                            <p>Get professional advice on farming practices and market trends.</p>
+                        </div>
+                        <div class="feature-card card">
+                            <h3>Cooperative Selling</h3>
+                            <p>Join forces with other farmers to meet bulk order requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marketplace Page -->
+        <section id="marketplace" class="page">
+            <div class="container">
+                <h2 class="section-title">Marketplace</h2>
+                
+                <div class="filters card">
+                    <h3>Filter Crops</h3>
+                    <div class="filter-grid">
+                        <div class="form-group">
+                            <input type="text" id="search-crops" class="form-input" placeholder="Search by crop name...">
+                        </div>
+                                                        <div class="form-group">
+                                    <label for="filter-category" class="form-label">Crops</label>
+                                    <input list="crops" id="filter-category" class="form-input" placeholder="Type a crop...">
+                                    
+                                    <datalist id="crops">
+                                        <!-- 🌾 Grains -->
+                                        <option value="Barley">
+                                        <option value="Finger Millet">
+                                        <option value="Maize">
+                                        <option value="Millet">
+                                        <option value="Rice">
+                                        <option value="Sorghum">
+                                        <option value="Teff">
+                                        <option value="Wheat">
+
+                                        <!-- 🥦 Vegetables -->
+                                        <option value="Amaranth">
+                                        <option value="Cabbage">
+                                        <option value="Carrots">
+                                        <option value="Cassava Leaves">
+                                        <option value="Kale (Sukuma Wiki)">
+                                        <option value="Okra">
+                                        <option value="Onions">
+                                        <option value="Spinach">
+                                        <option value="Tomatoes">
+
+                                        <!-- 🍎 Fruits -->
+                                        <option value="Apples">
+                                        <option value="Avocado">
+                                        <option value="Bananas">
+                                        <option value="Citrus (Oranges, Lemons, Tangerines)">
+                                        <option value="Coconuts">
+                                        <option value="Grapes">
+                                        <option value="Mangoes">
+                                        <option value="Papaya">
+                                        <option value="Pineapple">
+                                        <option value="Watermelon">
+
+                                        <!-- 🌱 Tubers -->
+                                        <option value="Cassava">
+                                        <option value="Sweet Potatoes">
+                                        <option value="Yams">
+                                        <option value="Irish Potatoes">
+                                        <option value="Taro (Cocoyam)">
+
+                                        <!-- 🌿 Legumes -->
+                                        <option value="Bambara Groundnuts">
+                                        <option value="Beans">
+                                        <option value="Chickpeas">
+                                        <option value="Cowpeas">
+                                        <option value="Groundnuts (Peanuts)">
+                                        <option value="Lentils">
+                                        <option value="Pigeon Peas">
+                                        <option value="Soybeans">
+
+                                        <!-- 💰 Cash Crops -->
+                                        <option value="Cocoa">
+                                        <option value="Coffee">
+                                        <option value="Cotton">
+                                        <option value="Oil Palm">
+                                        <option value="Rubber">
+                                        <option value="Sesame">
+                                        <option value="Sugarcane">
+                                        <option value="Sunflower">
+                                        <option value="Tea">
+                                        <option value="Tobacco">
+                                    </datalist>
+                                    </div>
+
+                               <div class="form-group">
+                                <label for="filter-location" class="form-label">Location</label>
+                                <input list="locations" id="filter-location" class="form-input" placeholder="Type a city...">
+                                <datalist id="locations">
+                                    <option value="Abidjan">
+                                    <option value="Abuja">
+                                    <option value="Accra">
+                                    <option value="Addis Ababa">
+                                    <option value="Alexandria">
+                                    <option value="Algiers">
+                                    <option value="Antananarivo">
+                                    <option value="Antsirabe">
+                                    <option value="Arusha">
+                                    <option value="Asmara">
+                                    <option value="Bamako">
+                                    <option value="Bangui">
+                                    <option value="Banjul">
+                                    <option value="Bata">
+                                    <option value="Beira">
+                                    <option value="Benghazi">
+                                    <option value="Bissau">
+                                    <option value="Bloemfontein">
+                                    <option value="Bo">
+                                    <option value="Bobo-Dioulasso">
+                                    <option value="Brazzaville">
+                                    <option value="Blantyre">
+                                    <option value="Bouaké">
+                                    <option value="Bujumbura">
+                                    <option value="Butare">
+                                    <option value="Cairo">
+                                    <option value="Cape Town">
+                                    <option value="Casablanca">
+                                    <option value="Conakry">
+                                    <option value="Constantine">
+                                    <option value="Cotonou">
+                                    <option value="Dakar">
+                                    <option value="Dar es Salaam">
+                                    <option value="Dire Dawa">
+                                    <option value="Djibouti">
+                                    <option value="Dodoma">
+                                    <option value="Douala">
+                                    <option value="Durban">
+                                    <option value="Entebbe">
+                                    <option value="Fez">
+                                    <option value="Francistown">
+                                    <option value="Freetown">
+                                    <option value="Garoua">
+                                    <option value="Gaborone">
+                                    <option value="Giza">
+                                    <option value="Gitega">
+                                    <option value="Gulu">
+                                    <option value="Harare">
+                                    <option value="Hargeisa">
+                                    <option value="Huambo">
+                                    <option value="Ibadan">
+                                    <option value="Johannesburg">
+                                    <option value="Juba">
+                                    <option value="Kampala">
+                                    <option value="Kano">
+                                    <option value="Kankan">
+                                    <option value="Kenema">
+                                    <option value="Kigali">
+                                    <option value="Kinshasa">
+                                    <option value="Kisumu">
+                                    <option value="Kitwe">
+                                    <option value="Kismayo">
+                                    <option value="Kumasi">
+                                    <option value="Lagos">
+                                    <option value="Libreville">
+                                    <option value="Lilongwe">
+                                    <option value="Lobito">
+                                    <option value="Lomé">
+                                    <option value="Luanda">
+                                    <option value="Lubumbashi">
+                                    <option value="Lusaka">
+                                    <option value="Marrakesh">
+                                    <option value="Manzini">
+                                    <option value="Maradi">
+                                    <option value="Masaru">
+                                    <option value="Mbabane">
+                                    <option value="Mbuji-Mayi">
+                                    <option value="Mekelle">
+                                    <option value="Mindelo">
+                                    <option value="Misrata">
+                                    <option value="Mogadishu">
+                                    <option value="Monrovia">
+                                    <option value="Moroni">
+                                    <option value="Mombasa">
+                                    <option value="Mopti">
+                                    <option value="Moundou">
+                                    <option value="Mwanza">
+                                    <option value="Mutare">
+                                    <option value="N'Djamena">
+                                    <option value="Nairobi">
+                                    <option value="Nampula">
+                                    <option value="Niamey">
+                                    <option value="Nouadhibou">
+                                    <option value="Nouakchott">
+                                    <option value="Nzérékoré">
+                                    <option value="Oran">
+                                    <option value="Omdurman">
+                                    <option value="Ouagadougou">
+                                    <option value="Parakou">
+                                    <option value="Port-Gentil">
+                                    <option value="Port Harcourt">
+                                    <option value="Port Louis">
+                                    <option value="Port Sudan">
+                                    <option value="Porto-Novo">
+                                    <option value="Praia">
+                                    <option value="Pretoria">
+                                    <option value="Pointe-Noire">
+                                    <option value="Rabat">
+                                    <option value="Saint-Louis">
+                                    <option value="São Tomé">
+                                    <option value="Serekunda">
+                                    <option value="Sfax">
+                                    <option value="Sikasso">
+                                    <option value="Sokodé">
+                                    <option value="Sousse">
+                                    <option value="Tamale">
+                                    <option value="Toamasina">
+                                    <option value="Touba">
+                                    <option value="Tripoli">
+                                    <option value="Tunis">
+                                    <option value="Victoria">
+                                    <option value="Walvis Bay">
+                                    <option value="Windhoek">
+                                    <option value="Yaoundé">
+                                    <option value="Yamoussoukro">
+                                    <option value="Zinder">
+                                </datalist>
+                            </div>
+
+                        <div class="form-group">
+                            <label for="price-range" class="form-label">Max Price: $<span id="price-value">60</span></label>
+                            <input type="range" id="price-range" class="form-input" min="1" max="100" value="50">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="crops-list">
+                    <h3>Available Crops</h3>
+                    <div id="crops-container" class="crops-grid">
+                        <!-- Crops will be loaded here dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Prices Page -->
+        <section id="prices" class="page">
+            <div class="container">
+                <h2 class="section-title">Market Prices</h2>
+                
+                <div class="card">
+                    <div class="form-group">
+                        <input type="text" id="search-prices" class="form-input" placeholder="Search for a crop...">
+                    </div>
+                    
+                    <div class="table-responsive">
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Crop</th>
+                                    <th>Price ($/kg)</th>
+                                    <th>Trend</th>
+                                    <th>Location</th>
+                                    <th>Last Updated</th>
+                                </tr>
+                            </thead>
+                            <tbody id="prices-table-body">
+                                <!-- Market price data will be added here dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advisory Page -->
+        <section id="advisory" class="page">
+            <div class="container">
+                <h2 class="section-title">Agricultural Advisory</h2>
+                
+                <div class="advisory-categories">
+                    <div class="category-buttons">
+                        <button class="category-btn active" data-category="all">All</button>
+                        <button class="category-btn" data-category="pest-control">Pest Control</button>
+                        <button class="category-btn" data-category="weather">Weather</button>
+                        <button class="category-btn" data-category="soil">Soil Management</button>
+                        <button class="category-btn" data-category="irrigation">Irrigation</button>
+                    </div>
+                </div>
+                
+                <div class="advisory-cards">
+                    <!-- Advisory cards will be loaded here dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Cooperative Page -->
+        <section id="cooperative" class="page">
+            <div class="container">
+                <h2 class="section-title">Cooperative Selling</h2>
+                
+                <div class="coop-intro card">
+                    <h3>Join a Cooperative Group</h3>
+                    <p>Combine your produce with other farmers to meet bulk order requirements and get better prices. Cooperatives allow small-scale farmers to compete in larger markets and negotiate better prices.</p>
+                </div>
+                
+                <div class="coop-groups">
+                    <h3>Available Cooperative Groups</h3>
+                    <div id="coop-container">
+                        <!-- Cooperative groups will be loaded here dynamically -->
+                    </div>
+                </div>
+
+                <div class="create-coop card">
+                    <h3>Create New Cooperative Group</h3>
+                    <form id="coop-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="coop-name" class="form-label">Cooperative Name</label>
+                                <input type="text" id="coop-name" class="form-input" required>
+                            </div>
+                                                <div class="form-group">
+                        <label for="filter-category" class="form-label">Crops</label>
+                        <input list="crops" id="filter-category" class="form-input" placeholder="Type a crop...">
+                        
+                        <datalist id="crops">
+                            <!-- 🌾 Grains -->
+                            <option value="Barley">
+                            <option value="Finger Millet">
+                            <option value="Maize">
+                            <option value="Millet">
+                            <option value="Rice">
+                            <option value="Sorghum">
+                            <option value="Teff">
+                            <option value="Wheat">
+
+                            <!-- 🥦 Vegetables -->
+                            <option value="Amaranth">
+                            <option value="Cabbage">
+                            <option value="Carrots">
+                            <option value="Cassava Leaves">
+                            <option value="Kale (Sukuma Wiki)">
+                            <option value="Okra">
+                            <option value="Onions">
+                            <option value="Spinach">
+                            <option value="Tomatoes">
+
+                            <!-- 🍎 Fruits -->
+                            <option value="Apples">
+                            <option value="Avocado">
+                            <option value="Bananas">
+                            <option value="Citrus (Oranges, Lemons, Tangerines)">
+                            <option value="Coconuts">
+                            <option value="Grapes">
+                            <option value="Mangoes">
+                            <option value="Papaya">
+                            <option value="Pineapple">
+                            <option value="Watermelon">
+
+                            <!-- 🌱 Tubers -->
+                            <option value="Cassava">
+                            <option value="Sweet Potatoes">
+                            <option value="Yams">
+                            <option value="Irish Potatoes">
+                            <option value="Taro (Cocoyam)">
+
+                            <!-- 🌿 Legumes -->
+                            <option value="Bambara Groundnuts">
+                            <option value="Beans">
+                            <option value="Chickpeas">
+                            <option value="Cowpeas">
+                            <option value="Groundnuts (Peanuts)">
+                            <option value="Lentils">
+                            <option value="Pigeon Peas">
+                            <option value="Soybeans">
+
+                            <!-- 💰 Cash Crops -->
+                            <option value="Cocoa">
+                            <option value="Coffee">
+                            <option value="Cotton">
+                            <option value="Oil Palm">
+                            <option value="Rubber">
+                            <option value="Sesame">
+                            <option value="Sugarcane">
+                            <option value="Sunflower">
+                            <option value="Tea">
+                            <option value="Tobacco">
+                        </datalist>
+                        </div>
+
+                            <div class="form-group">
+                                <label for="coop-target" class="form-label">Target Quantity (kg)</label>
+                                <input type="number" id="coop-target" class="form-input" min="100" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="coop-price" class="form-label">Price per kg ($)</label>
+                                <input type="number" id="coop-price" class="form-input" step="0.01" min="0.1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="coop-location" class="form-label">Location</label>
+                                <input type="text" id="coop-location" class="form-input" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn">Create Cooperative</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                
+                <div class="contact-grid">
+                    <div class="card">
+                        <h3>Send us a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name" class="form-label">Your Name</label>
+                                <input type="text" id="contact-name" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email" class="form-label">Email Address</label>
+                                <input type="email" id="contact-email" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message" class="form-label">Message</label>
+                                <textarea id="contact-message" class="form-input" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <h4>Email</h4>
+                                <p>sigeicleopatra@zetech.ac.ke</p>
+                            </div>
+                            <div class="contact-item">
+                                <h4>Phone</h4>
+                                <p>+254 792 571 129</p>
+                            </div>
+                            <div class="contact-item">
+                                <h4>WhatsApp</h4>
+                                <p>+254 792 571 129</p>
+                            </div>
+                            <div class="contact-item">
+                                <h4>Phisical Address</h4>
+                                <p>Moi Avenue, Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Auth Modals -->
+        <div id="login-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Login to Your Account</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="login-email" class="form-label">Email</label>
+                        <input type="email" id="login-email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password" class="form-label">Password</label>
+                        <input type="password" id="login-password" class="form-input" required>
+                    </div>
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+            </div>
+        </div>
+
+        <div id="register-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Create an Account</h2>
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="register-name" class="form-label">Full Name</label>
+                        <input type="text" id="register-name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email" class="form-label">Email</label>
+                        <input type="email" id="register-email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-role" class="form-label">I am a</label>
+                        <select id="register-role" class="form-input" required>
+                            <option value="">Select Role</option>
+                            <option value="farmer">Farmer</option>
+                            <option value="buyer">Buyer</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-location" class="form-label">Location</label>
+                        <input type="text" id="register-location" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="register-phone" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password" class="form-label">Password</label>
+                        <input type="password" id="register-password" class="form-input" minlength="8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm" class="form-label">Confirm Password</label>
+                        <input type="password" id="register-confirm" class="form-input" minlength="8" required>
+                    </div>
+                    <button type="submit" class="btn">Register</button>
+                </form>
+                <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+            </div>
+        </div>
+
+        <!-- Dashboard Views -->
+        <div id="farmer-dashboard" class="dashboard modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Farmer Dashboard</h2>
+                
+                <div class="dashboard-tabs">
+                    <button class="tab-btn active" data-tab="my-crops">My Crops</button>
+                    <button class="tab-btn" data-tab="add-crop">Add New Crop</button>
+                    <button class="tab-btn" data-tab="my-coops">My Cooperatives</button>
+                </div>
+                
+                <div class="tab-content active" id="my-crops">
+                    <h3>My Crop Listings</h3>
+                    <div id="farmer-crops">
+                        <datalist id="crops">
+
+
+                        </datalist>
+                        <!-- Farmer's crops will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="add-crop">
+                    <h3>Add New Crop Listing</h3>
+                    <form id="add-crop-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="crop-name" class="form-label">Crop Name</label>
+                                <input type="text" id="crop-name" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="crop-category" class="form-label">Category</label>
+                                <select id="crop-category" class="form-input" required>
+                                    <option value="">Select Category</option>
+                                    <option value="grains">Grains</option>
+                                    <option value="vegetables">Vegetables</option>
+                                    <option value="fruits">Fruits</option>
+                                    <option value="tubers">Tubers</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="crop-quantity" class="form-label">Quantity (kg)</label>
+                                <input type="number" id="crop-quantity" class="form-input" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="crop-price" class="form-label">Price per kg ($)</label>
+                                <input type="number" id="crop-price" class="form-input" step="0.01" min="0.1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="crop-location" class="form-label">Location</label>
+                                <input type="text" id="crop-location" class="form-input" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="crop-description" class="form-label">Description</label>
+                                <textarea id="crop-description" class="form-input" rows="3"></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn">Add Crop</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="my-coops">
+                    <h3>My Cooperative Memberships</h3>
+                    <div id="farmer-coops">
+                        <!-- Farmer's cooperatives will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="buyer-dashboard" class="dashboard modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Buyer Dashboard</h2>
+                
+                <div class="dashboard-tabs">
+                    <button class="tab-btn active" data-tab="browse-crops">Browse Crops</button>
+                    <button class="tab-btn" data-tab="my-inquiries">My Inquiries</button>
+                </div>
+                
+                <div class="tab-content active" id="browse-crops">
+                    <h3>Available Crops</h3>
+                    <div class="filters">
+                        <!-- Filters similar to marketplace -->
+                    </div>
+                    <div id="buyer-crops">
+                        <!-- Crops will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="my-inquiries">
+                    <h3>My Crop Inquiries</h3>
+                    <div id="buyer-inquiries">
+                        <!-- Buyer's inquiries will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 AgriTech - Digital Farmers' Marketplace & Advisory System. All rights reserved.</p>
+        </div>
+    </footer>
+<script type="module" src="./afrifarm.js"></script>
+
+</body>
+</html>
